@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#1e3a8a" />
+  <title>أركان أوتو | معرض السيارات الأول في القاهرة</title>
+  <meta name="description" content="أركان أوتو - معرض سيارات فاخر في القاهرة. أفضل عروض السيارات الجديدة والمستعملة، تقسيط مريح، ضمان الجودة وخدمة عملاء متميزة." />
+  <meta name="keywords" content="سيارات, القاهرة, معرض سيارات, اركان اوتو, Arkan Auto, عروض سيارات, تقسيط سيارات, Hyundai, Toyota, Kia, Jetour, Volkswagen, Nissan" />
+  <meta name="author" content="Arkan Auto" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="أركان أوتو | معرض السيارات الأول في القاهرة" />
+  <meta property="og:description" content="أفضل عروض السيارات الجديدة والمستعملة في القاهرة. تقسيط مريح وضمان الجودة." />
+  <meta property="og:image" content="logo.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="icon" type="image/jpeg" href="logo.jpg" />
+  <link rel="canonical" href="/" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800;900&family=Playfair+Display:wght@600;700;900&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== PRELOADER ===== -->
+  <div class="preloader" id="preloader">
+    <div class="preloader-logo">
+      <img src="logo.jpg" alt="Arkan Auto" />
+      <div class="loader-bar"><span></span></div>
+    </div>
+  </div>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="nav-logo">
+        <img src="logo.jpg" alt="Arkan Auto Logo" />
+        <span>ARKAN AUTO</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#home">الرئيسية</a>
+        <a href="#cars">السيارات</a>
+        <a href="#offers">العروض</a>
+        <a href="#about">من نحن</a>
+        <a href="#reviews">آراء العملاء</a>
+        <a href="#contact">تواصل معنا</a>
+      </nav>
+
+      <button class="nav-toggle" id="navToggle" aria-label="فتح القائمة">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <img src="hyundai-tucson.jpg" alt="عروض سيارات أركان أوتو" />
+      <div class="hero-overlay"></div>
+    </div>
+
+    <div class="container hero-content">
+      <span class="hero-badge fade-up">BLACK FRIDAY · عروض حصرية</span>
+      <h1 class="hero-title fade-up delay-1">
+        أفضل عروض السيارات<br/><span class="accent">في القاهرة</span>
+      </h1>
+      <p class="hero-sub fade-up delay-2">
+        سيارات جديدة ومستعملة بحالة ممتازة وأسعار تنافسية — تقسيط مريح، ضمان حقيقي، وثقة بلا حدود.
+      </p>
+      <div class="hero-cta fade-up delay-3">
+        <a href="#cars" class="btn btn-primary">مشاهدة السيارات</a>
+        <a href="#contact" class="btn btn-ghost">تواصل معنا</a>
+      </div>
+
+      <div class="hero-stats fade-up delay-4">
+        <div><strong data-count="15">0</strong><span>سنة خبرة</span></div>
+        <div><strong data-count="2500">0</strong><span>عميل سعيد</span></div>
+        <div><strong data-count="40">0</strong><span>موديل متاح</span></div>
+      </div>
+    </div>
+
+    <a href="#cars" class="scroll-down" aria-label="scroll"><span></span></a>
+  </section>
+
+  <!-- ===== FEATURED CARS ===== -->
+  <section class="section" id="cars">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">معرض السيارات</span>
+        <h2>سياراتنا <span class="accent">المميزة</span></h2>
+        <p>اكتشف مجموعتنا الواسعة من السيارات الفاخرة الجديدة والمستعملة بأفضل الأسعار في مصر.</p>
+      </div>
+
+      <div class="filters" id="filters">
+        <button class="filter-btn active" data-filter="all">الكل</button>
+        <button class="filter-btn" data-filter="suv">SUV</button>
+        <button class="filter-btn" data-filter="sedan">Sedan</button>
+        <button class="filter-btn" data-filter="luxury">Luxury</button>
+        <button class="filter-btn" data-filter="used">Used</button>
+      </div>
+
+      <div class="cars-grid" id="carsGrid">
+        <!-- Cards injected by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== OFFERS ===== -->
+  <section class="section section-dark" id="offers">
+    <div class="container">
+      <div class="section-head light">
+        <span class="eyebrow">BLACK FRIDAY</span>
+        <h2>عروض <span class="accent-gold">محدودة</span></h2>
+        <p>كاش باك يصل إلى 53,100 جنيه — العرض ساري لفترة محدودة فقط.</p>
+      </div>
+
+      <div class="countdown" id="countdown">
+        <div><strong id="cdDays">00</strong><span>يوم</span></div>
+        <div><strong id="cdHours">00</strong><span>ساعة</span></div>
+        <div><strong id="cdMins">00</strong><span>دقيقة</span></div>
+        <div><strong id="cdSecs">00</strong><span>ثانية</span></div>
+      </div>
+
+      <div class="offers-grid">
+        <article class="offer-card">
+          <div class="offer-img"><img src="toyota-fortuner.jpg" alt="Toyota Fortuner" loading="lazy" /></div>
+          <div class="offer-body">
+            <span class="badge-pulse">كاش باك 53,100</span>
+            <h3>Toyota Fortuner</h3>
+            <p>SUV فاخرة بمواصفات استثنائية</p>
+            <a href="#contact" class="btn btn-primary btn-sm">احجز الآن</a>
+          </div>
+        </article>
+        <article class="offer-card">
+          <div class="offer-img"><img src="vw-tiguan.jpg" alt="VW Tiguan" loading="lazy" /></div>
+          <div class="offer-body">
+            <span class="badge-pulse">كاش باك 36,000</span>
+            <h3>Volkswagen Tiguan</h3>
+            <p>أداء ألماني وراحة لا تضاهى</p>
+            <a href="#contact" class="btn btn-primary btn-sm">احجز الآن</a>
+          </div>
+        </article>
+        <article class="offer-card">
+          <div class="offer-img"><img src="kia-sportage.jpg" alt="Kia Sportage" loading="lazy" /></div>
+          <div class="offer-body">
+            <span class="badge-pulse">كاش باك 32,600</span>
+            <h3>Kia Sportage Premium</h3>
+            <p>تصميم عصري وتقنيات متطورة</p>
+            <a href="#contact" class="btn btn-primary btn-sm">احجز الآن</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== WHY CHOOSE US ===== -->
+  <section class="section" id="why">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">لماذا أركان أوتو</span>
+        <h2>ثقة بلا <span class="accent">حدود</span></h2>
+        <p>نلتزم بتقديم تجربة شراء استثنائية مع كل سيارة.</p>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature reveal"><div class="ic">💰</div><h4>أفضل الأسعار</h4><p>أسعار تنافسية بدون مفاجآت.</p></div>
+        <div class="feature reveal"><div class="ic">🛡️</div><h4>ضمان الجودة</h4><p>كل سيارة تخضع لفحص شامل.</p></div>
+        <div class="feature reveal"><div class="ic">📊</div><h4>تقسيط مريح</h4><p>خطط تقسيط تناسب جميع العملاء.</p></div>
+        <div class="feature reveal"><div class="ic">🎧</div><h4>خدمة عملاء ممتازة</h4><p>فريق دعم متاح طوال الأسبوع.</p></div>
+        <div class="feature reveal"><div class="ic">⚡</div><h4>سرعة في الإجراءات</h4><p>استلام سيارتك في أسرع وقت.</p></div>
+        <div class="feature reveal"><div class="ic">✅</div><h4>سيارات معتمدة</h4><p>مصدر موثوق وأوراق رسمية.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="section section-alt" id="about">
+    <div class="container about-grid">
+      <div class="about-img reveal">
+        <img src="showroom.png" alt="معرض أركان أوتو" loading="lazy" />
+        <div class="about-badge">منذ 2010</div>
+      </div>
+      <div class="about-text reveal">
+        <span class="eyebrow">من نحن</span>
+        <h2>أركان أوتو — <span class="accent">ثقة بلا حدود</span></h2>
+        <p>
+          نحن في <strong>أركان أوتو</strong> نمتلك أكثر من 15 عاماً من الخبرة في سوق السيارات المصري.
+          من قلب القاهرة، نقدم لعملائنا مجموعة واسعة من السيارات الجديدة والمستعملة من أكبر العلامات العالمية،
+          مع التزام كامل بالجودة، الشفافية، وراحة العميل.
+        </p>
+        <ul class="about-list">
+          <li>أكثر من 2,500 عميل سعيد</li>
+          <li>أكثر من 40 موديل متاح حالياً</li>
+          <li>شراكات رسمية مع أبرز الوكلاء</li>
+          <li>سمعة موثوقة في السوق المصري</li>
+        </ul>
+        <a href="#contact" class="btn btn-primary">تواصل معنا الآن</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== REVIEWS ===== -->
+  <section class="section" id="reviews">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">آراء العملاء</span>
+        <h2>ماذا يقول <span class="accent">عملاؤنا</span></h2>
+      </div>
+
+      <div class="reviews-slider">
+        <div class="reviews-track" id="reviewsTrack">
+          <!-- injected -->
+        </div>
+        <div class="reviews-dots" id="reviewsDots"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== GALLERY ===== -->
+  <section class="section section-alt" id="gallery">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">معرض الصور</span>
+        <h2>لحظات من <span class="accent">أركان أوتو</span></h2>
+      </div>
+      <div class="gallery" id="gallery">
+        <img src="hyundai-tucson.jpg" alt="Hyundai Tucson" loading="lazy" />
+        <img src="jetour-t1.jpg" alt="Jetour T1" loading="lazy" />
+        <img src="kia-sportage.jpg" alt="Kia Sportage" loading="lazy" />
+        <img src="jetour-t2.jpg" alt="Jetour T2" loading="lazy" />
+        <img src="nissan-sunny.jpg" alt="Nissan Sunny" loading="lazy" />
+        <img src="toyota-fortuner.jpg" alt="Toyota Fortuner" loading="lazy" />
+        <img src="toyota-corolla.jpg" alt="Toyota Corolla" loading="lazy" />
+        <img src="vw-tiguan.jpg" alt="Volkswagen Tiguan" loading="lazy" />
+        <img src="showroom.png" alt="Showroom" loading="lazy" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="section" id="contact">
+    <div class="container contact-grid">
+      <div class="contact-info reveal">
+        <span class="eyebrow">تواصل معنا</span>
+        <h2>زورونا في <span class="accent">القاهرة</span></h2>
+        <p>نحن هنا لخدمتك. تواصل معنا عبر القنوات التالية أو قم بزيارتنا في المعرض.</p>
+
+        <ul class="contact-list">
+          <li><span>📞</span><a href="tel:+201000000000">+20 100 000 0000</a></li>
+          <li><span>💬</span><a href="https://wa.me/201000000000" target="_blank" rel="noopener">واتساب مباشر</a></li>
+          <li><span>📘</span><a href="https://facebook.com/ArkanAuto" target="_blank" rel="noopener">صفحة الفيسبوك</a></li>
+          <li><span>📍</span><a href="https://maps.app.goo.gl/FDuiEUDtyfHtwr4s5" target="_blank" rel="noopener">عرض الموقع على الخريطة</a></li>
+        </ul>
+
+        <div class="map">
+          <iframe src="https://www.google.com/maps?q=Cairo,Egypt&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="موقع أركان أوتو"></iframe>
+        </div>
+      </div>
+
+      <form class="contact-form reveal" id="contactForm" novalidate>
+        <h3>أرسل رسالتك</h3>
+        <div class="field"><label>الاسم</label><input type="text" name="name" required minlength="2" maxlength="60" /></div>
+        <div class="field"><label>رقم الهاتف</label><input type="tel" name="phone" required pattern="[0-9+ ]{7,15}" /></div>
+        <div class="field"><label>البريد الإلكتروني</label><input type="email" name="email" required /></div>
+        <div class="field"><label>رسالتك</label><textarea name="message" rows="4" required minlength="5" maxlength="500"></textarea></div>
+        <button type="submit" class="btn btn-primary">إرسال الرسالة</button>
+        <div class="form-success" id="formSuccess">✅ تم إرسال رسالتك بنجاح! سنتواصل معك قريباً.</div>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="#home" class="nav-logo">
+          <img src="logo.jpg" alt="Arkan Auto" />
+          <span>ARKAN AUTO</span>
+        </a>
+        <p class="muted">أركان أوتو — معرض السيارات الأول في القاهرة. ثقة بلا حدود.</p>
+      </div>
+      <div>
+        <h5>روابط سريعة</h5>
+        <ul>
+          <li><a href="#cars">السيارات</a></li>
+          <li><a href="#offers">العروض</a></li>
+          <li><a href="#about">من نحن</a></li>
+          <li><a href="#contact">تواصل معنا</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>تابعنا</h5>
+        <div class="socials">
+          <a href="https://facebook.com/ArkanAuto" aria-label="Facebook" target="_blank" rel="noopener">f</a>
+          <a href="https://wa.me/201000000000" aria-label="WhatsApp" target="_blank" rel="noopener">w</a>
+          <a href="https://instagram.com" aria-label="Instagram" target="_blank" rel="noopener">i</a>
+          <a href="tel:+201000000000" aria-label="Phone">☎</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">© <span id="year"></span> Arkan Auto — جميع الحقوق محفوظة.</div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp -->
+  <a href="https://wa.me/201000000000" class="whatsapp-float" target="_blank" rel="noopener" aria-label="WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor" width="28" height="28"><path d="M20.52 3.48A11.86 11.86 0 0012.04 0C5.5 0 .2 5.3.2 11.84c0 2.09.55 4.13 1.6 5.93L0 24l6.4-1.67a11.82 11.82 0 005.63 1.43h.01c6.54 0 11.84-5.3 11.84-11.84 0-3.17-1.23-6.15-3.36-8.44zM12.04 21.3h-.01a9.45 9.45 0 01-4.82-1.32l-.35-.21-3.8.99 1.02-3.7-.23-.38a9.46 9.46 0 01-1.45-5.04c0-5.23 4.26-9.48 9.49-9.48 2.53 0 4.91.99 6.7 2.78a9.41 9.41 0 012.78 6.71c0 5.23-4.26 9.48-9.33 9.65zm5.2-7.1c-.28-.14-1.68-.83-1.94-.93-.26-.09-.45-.14-.64.14-.19.28-.74.93-.9 1.12-.17.19-.33.21-.61.07-.28-.14-1.19-.44-2.27-1.4-.84-.75-1.4-1.67-1.57-1.95-.16-.28-.02-.43.12-.57.13-.13.28-.33.42-.5.14-.16.19-.28.28-.47.09-.19.05-.35-.02-.5-.07-.14-.64-1.54-.88-2.11-.23-.55-.47-.48-.64-.49l-.55-.01c-.19 0-.5.07-.76.35-.26.28-1 .98-1 2.38 0 1.4 1.02 2.76 1.16 2.95.14.19 2 3.06 4.85 4.29.68.29 1.2.47 1.62.6.68.22 1.3.19 1.78.12.54-.08 1.68-.69 1.91-1.35.24-.66.24-1.23.17-1.35-.07-.12-.26-.19-.54-.33z"/></svg>
+  </a>
+
+  <button class="back-top" id="backTop" aria-label="إلى الأعلى">↑</button>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" hidden>
+    <span class="lb-close" id="lbClose">✕</span>
+    <img id="lbImg" alt="" />
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
